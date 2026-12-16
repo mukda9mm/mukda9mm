@@ -1,42 +1,43 @@
 
 <div align="center">
 
-<img src="./profile-banner.png" width="100%" alt="Mukda Web Developer Banner">
+<img src="./profile.png" width="100%" alt="Mukda Web Developer Banner">
 
 <br>
 
-<h2>Hi, I'm Mukda 👋</h2>
 
-<h3>Computer Science Student | Web Developer</h3>
+<h2>Hi, I'm Mukda</h2>
+
+<h3>Computer Science Student | Data & Analytics Enthusiast</h3>
 
 <p>
   <img src="https://img.shields.io/badge/Khon_Kaen_University-Computer_Science-23395B?style=flat-square">
-  <img src="https://img.shields.io/badge/Focus-Web_Development-527AA3?style=flat-square">
+  <img src="https://img.shields.io/badge/Focus-Data_&_Analytics-527AA3?style=flat-square">
+  <img src="https://img.shields.io/badge/Interests-Machine_Learning-8497AD?style=flat-square">
   <img src="https://img.shields.io/badge/Status-Learning-8497AD?style=flat-square">
 </p>
 
-<p>
-  <i>Keep Learning. Keep Building. Keep Growing.</i>
+
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=4000&pause=1500&color=527AA3&center=true&vCenter=true&width=750&lines=Keep+Learning.+Keep+Building.+Keep+Growing." />
 </p>
+
+
 
 </div>
 
----
-
-## 👩🏻‍💻 About Me
-
-Hello! I'm Mukda, a Computer Science student at Khon Kaen University.
-
-I'm interested in building web applications and developing software solutions. I enjoy learning new technologies, exploring different tools, and turning ideas into practical projects.
-
-- 🎓 Computer Science Student at Khon Kaen University
-- 💻 Interested in Frontend & Backend Development
-- 🌱 Currently improving my Web Development skills
-- 🚀 Learning through hands-on projects and teamwork
 
 ---
 
-## 🛠️ Tech Stack
+##  About Me
+สวัสดีค่ะ ฉันเป็นนักศึกษาสาขาวิทยาการคอมพิวเตอร์ มหาวิทยาลัยขอนแก่น สนใจด้าน Data Engineering, Data Analytics และ Machine Learning โดยมุ่งเน้นการนำเทคโนโลยีและข้อมูลมาใช้แก้ไขปัญหาและสนับสนุนการตัดสินใจทางธุรกิจ
+
+มีทักษะพื้นฐานด้าน Python, SQL, PostgreSQL และ MySQL รวมถึงการพัฒนาแอปพลิเคชัน ปัจจุบันกำลังพัฒนาความรู้ด้าน Data และ Business Analytics พร้อมเรียนรู้และต่อยอดทักษะสู่การทำงานจริง
+
+---
+
+##  Tech Stack
 
 **Languages**
 
@@ -68,7 +69,7 @@ I'm interested in building web applications and developing software solutions. I
 
 ---
 
-## 📊 GitHub Analytics
+##  GitHub Analytics
 
 <div align="center">
 
@@ -79,13 +80,13 @@ I'm interested in building web applications and developing software solutions. I
 
 ---
 
-## 🚀 Featured Projects
+##  Featured Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🌱 PlantPal
+###  PlantPal
 
 Personal Plant Care Management System
 
@@ -101,7 +102,7 @@ A web application for recording and planning plant care activities.
 </td>
 <td width="50%" valign="top">
 
-### 🐱 Virtual Pet Simulator
+###  Virtual Pet Simulator
 
 AI Companion Application
 
