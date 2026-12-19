@@ -80,51 +80,54 @@
 
 ---
 
-##  Featured Projects
+<h2 align="center">✨ Featured Projects</h2>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+---
+### 🌱 PlantPal
+**Personal Plant Care Management System** · *Team Project*
 
-###  PlantPal
+เว็บแอปสำหรับบันทึกและวางแผนการดูแลต้นไม้ พร้อมระบบติดตามสถานะสุขภาพต้นไม้
 
-Personal Plant Care Management System
+![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?logo=tailwindcss&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?logo=springboot&logoColor=white)
 
-A web application for recording and planning plant care activities.
+**My role:** REST API จัดการข้อมูลต้นไม้ (เพิ่ม/แก้ไข/ลบ/ค้นหา) และหน้า Dashboard<br>
+**Highlights:** State & Memento design patterns
 
-**Technologies**
-- React
-- Tailwind CSS
-- Spring Boot
-
-[View Repository →](https://github.com/lloganlrithm/Tree_Management_Final)
-
-</td>
-<td width="50%" valign="top">
-
-###  Virtual Pet Simulator
-
-AI Companion Application
-
-A virtual pet simulator with feeding, playing, sleeping, and pet status management.
-
-**Technologies**
-- Python
-- REST API
-- JSON
-- Unit Testing
-
-[View Repository →](https://github.com/144P75/script_project)
-
-</td>
-</tr>
-</table>
-
+[🔗 View Repository](https://github.com/lloganlrithm/Tree_Management_Final)
 
 ---
 
-<div align="center">
+### 🐾 Virtual Pet Simulator
+**AI Companion Application** · *Team Project*
 
+เกมสัตว์เลี้ยงเสมือนที่มี AI ให้อาหาร เล่น นอนหลับ และจัดการสถานะของสัตว์เลี้ยง
+
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-009688)
+![JSON](https://img.shields.io/badge/JSON-000000?logo=json&logoColor=white)
+![Unit Testing](https://img.shields.io/badge/Unit_Testing-25A162)
+
+**Highlights:** พัฒนาเป็น Sprint พร้อมนำเสนอความคืบหน้าทุกรอบ
+
+[🔗 View Repository](https://github.com/144P75/script_project)
+
+---
+
+### 🍳 CookHub
+**Collaborative University Project** · *Team Project*
+
+เว็บแอปสูตรอาหารและคอร์สเรียนทำอาหาร มีระบบเชฟ บทเรียนวิดีโอ รีวิว และรายการโปรด
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?logo=express&logoColor=white)
+![EJS](https://img.shields.io/badge/EJS-B4CA65?logo=ejs&logoColor=black)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white)
+
+**My role:** หน้าคอร์สเรียนฝั่งผู้ใช้
+
+[🔗 View Repository](https://github.com/tanadoncha-bit/Project_Data_Serialization)
 ### ✦ Thanks for visiting my profile! ✦
 
 <img src="https://img.shields.io/badge/Made_with-Curiosity-23395B?style=flat-square">
